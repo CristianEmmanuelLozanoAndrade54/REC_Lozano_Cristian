@@ -5,7 +5,7 @@ En la institución los reportes de fallas en luminarias, mobiliario y sanitarios
 - Nombre: Cristian Emmanuel Lozano Andrade
 - Unidades: U1, U3, U4 y U5
 ## 3. Evidencias
-- [Recuperación](docs/Recuperacion.pdf)
+- [Recuperación]([docs/Recuperacion.pdf](https://github.com/CristianEmmanuelLozanoAndrade54/REC_Lozano_Cristian/blob/main/Docs/Recuperacion.pdf))
 - [Diagrama UML de Clases](https://github.com/CristianEmmanuelLozanoAndrade54/REC_Lozano_Cristian/blob/main/Docs/diagramas/U4_Clases%20(1)%20(1).drawio)
 - [Diagrama UML de Secuencia](https://github.com/CristianEmmanuelLozanoAndrade54/REC_Lozano_Cristian/blob/main/Docs/diagramas/U4_Secuencia.drawio)
 ## 4. Seguimiento
