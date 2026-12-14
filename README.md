@@ -6,11 +6,13 @@ En la institución los reportes de fallas en luminarias, mobiliario y sanitarios
 - Unidades: U1, U3, U4 y U5
 ## 3. Evidencias
 - [Recuperación](docs/Recuperacion.pdf)
-- [Agrega un enlace relativo a cada editable que corresponda.]
+- [Diagrama UML de Clases](https://github.com/CristianEmmanuelLozanoAndrade54/REC_Lozano_Cristian/blob/main/Docs/diagramas/U4_Clases%20(1)%20(1).drawio)
+- [Diagrama UML de Secuencia](https://github.com/CristianEmmanuelLozanoAndrade54/REC_Lozano_Cristian/blob/main/Docs/diagramas/U4_Secuencia.drawio)
 ## 4. Seguimiento
-- Trello: [Enlace directo al tablero]
+- Trello: [Enlace directo al tablero](https://trello.com/b/dxV9Tuij/reclozanocristian)
 - Rama de integración: rec-integracion
 - Rama personal: rec-apellido-nombre
-- PR personal: [Enlace directo, cuando exista]
+- PR personal:[Enlace Personal](https://github.com/CristianEmmanuelLozanoAndrade54/REC_Lozano_Cristian/pull/1)
 ## 5. Estado y pendientes
 [Indica qué terminaste y qué falta realmente.]
+Terminé el documento de recuperación, así cómo también realicé los diagramas que me fueron solicitados, la configuración del tablero en Trello y las ramas de trabajo dentro de Github
